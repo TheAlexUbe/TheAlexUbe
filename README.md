@@ -6,22 +6,13 @@ Bienvenido a mi espacio en GitHub. Soy un entusiasta de la tecnología, amante d
 
 ## 🚀 Sobre mí
 
-- 🎓 Estudiante curioso, futuro especialista en **matemáticas avanzadas** y **ciberseguridad ofensiva**.
-- 🧠 Fan del pensamiento rápido, estilo *Scorpion*, y de usar la lógica para resolver problemas complejos.
-- 🧰 Me encanta construir desde cero: desde maquetas de aeropuertos con circuitos eléctricos hasta dispositivos tipo *Flipper Zero*.
+- 🎓 Estudiante curioso, futuro especialista en **matemáticas avanzadas** y **aviación**.
+- 🧠 Fan del pensamiento rápido
+- 🧰 Me encanta construir desde cero
 - ✈️ Apasionado de la **aviación**, vuelo virtual (FlightGear) y radioescucha ATC 📻.
 - 🔐 Jugando con el **T-Embed CC1101**, SDRs, antenas, y protocolos RF.
 - 🕹️ Gamer casual con gusto por *Zelda: BOTW* y *Super Smash Bros.*
-- 🧩 Entusiasta del **cubo Rubik**, dominando el principiante y escalando al siguiente nivel.
-
----
-
-## 🧠 En lo que estoy trabajando:
-
-- 🛠️ Un *Flipper Zero casero* usando el T-Embed de LilyGO y otras herramientas RF.
-- 📟 Un script para automatizar radioscucha ATC desde casa con antena casera.
-- 💻 Automatizaciones en Bash y herramientas de bajo nivel para Linux.
-- 📐 Preparación para competencias de matemáticas y lógica.
+- 🧩 Entusiasta del **cubo Rubik.**
 
 ---
 
@@ -37,28 +28,17 @@ Bienvenido a mi espacio en GitHub. Soy un entusiasta de la tecnología, amante d
 
 ---
 
-## 🌱 Aprendiendo ahora mismo:
-
-- Ethical Hacking 🧠🛡️
-- Montaje y análisis de redes con Wireshark y SDR
-- Japonés 🇯🇵 (con método Pareto + conversaciones orales)
-- Nuevas formas de optimizar PCs de bajo rendimiento
-- Hacerme una mejor persona (gracias a ciertas Jackys de la vida 😉)
-
----
-
 ## 🗂️ Algunos de mis proyectos:
 
 - 📡 **SDR Airport Listener** – Monitor de radio de torre desde casa.
 - 🔐 **Flipper Clone Project** – Experimentos RF con LilyGO.
 - 💡 **Maqueta eléctrica del aeropuerto de Vallarta** – Integrando teoría eléctrica con diseño físico.
-- 🧠 **Reto matemático 2025** – Resolver 365 problemas complejos de lógica/mates.
 
 ---
 
 ## 📫 ¿Quieres contactarme?
 
-- 💬 Telegram: @alex_ube (pregunta con confianza)
+- 💬 Telegram: @TheAlexUbe (pregunta con confianza)
 - ✉️ Email: *privado por ahora, pero planeo hacer uno técnico*
 - 💻 GitHub: Aquí mismo 😄
 
