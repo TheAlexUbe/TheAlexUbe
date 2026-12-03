@@ -6,13 +6,10 @@ Bienvenido a mi espacio en GitHub. Soy un entusiasta de la tecnología, amante d
 
 ## 🚀 Sobre mí
 
-- 🎓 Estudiante curioso, futuro especialista en **matemáticas avanzadas** y **aviación**.
-- 🧠 Fan del pensamiento rápido y de entender cómo funcionan las cosas por dentro.
-- 🧰 Me encanta construir desde cero: del circuito a la interfaz.
-- ✈️ Apasionado de la **aviación**, el vuelo virtual (FlightGear), la radioescucha ATC 📻 y los simuladores.
-- 🔐 Jugando con el **T-Embed CC1101**, SDRs, antenas y protocolos RF.
-- 🕹️ Gamer casual con gusto por *Zelda: BOTW* y *Super Smash Bros.*
-- 🧩 Entusiasta del **cubo Rubik**.
+- 🎓 Estudiante de **matemáticas** y **aviación**.
+- ✈️ Construyo software de aviación: simuladores ATC, radio y herramientas web.
+- 🔐 Electrónica y RF: **T-Embed CC1101**, SDRs y antenas.
+- 🐧 Linux a diario, código abierto y aprender construyendo.
 
 ---
 
